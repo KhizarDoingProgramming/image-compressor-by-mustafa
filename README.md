@@ -147,7 +147,6 @@ Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 ## ⚖️ License & Attribution
 
 - Created, redesigned & maintained by **[Mustafa Khizar](https://github.com/KhizarDoingProgramming)**.
-- Original upstream compression engine by **[Abue Ammar](https://github.com/abue-ammar)**, licensed under MIT.
 - Full license details in [LICENSE](LICENSE).
 
 ---
