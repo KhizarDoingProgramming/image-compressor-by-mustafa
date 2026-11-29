@@ -1,4 +1,4 @@
-package com.abueammar.imagecompressor
+package com.mustafakhizar.imagecompressor
 
 import android.os.Bundle
 import androidx.core.view.WindowCompat

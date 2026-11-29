@@ -16,10 +16,10 @@ val tauriProperties = Properties().apply {
 
 android {
     compileSdk = 34
-    namespace = "com.abueammar.imagecompressor"
+    namespace = "com.mustafakhizar.imagecompressor"
     defaultConfig {
         manifestPlaceholders["usesCleartextTraffic"] = "false"
-        applicationId = "com.abueammar.imagecompressor"
+        applicationId = "com.mustafakhizar.imagecompressor"
         minSdk = 28
         targetSdk = 34
         versionCode = tauriProperties.getProperty("tauri.android.versionCode", "1").toInt()
