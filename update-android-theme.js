@@ -27,7 +27,7 @@ const androidSrcDir = path.join(
   "main",
   "java",
   "com",
-  "abueammar",
+  "mustafakhizar",
   "imagecompressor"
 );
 
@@ -89,7 +89,7 @@ const nightThemeContent = `<resources xmlns:tools="http://schemas.android.com/to
 
 // Update MainActivity to handle edge-to-edge properly
 const mainActivityFile = path.join(androidSrcDir, "MainActivity.kt");
-const mainActivityContent = `package com.abueammar.imagecompressor
+const mainActivityContent = `package com.mustafakhizar.imagecompressor
 
 import android.os.Bundle
 import androidx.core.view.WindowCompat

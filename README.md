@@ -18,7 +18,7 @@
       <img src="https://img.shields.io/badge/License-MIT-black.svg?style=flat" alt="MIT License" />
     </a>
     <a href="https://github.com/KhizarDoingProgramming">
-      <img src="https://img.shields.io/badge/Creator-Mustafa-1C1917?style=flat&logo=github" alt="GitHub Profile" />
+      <img src="https://img.shields.io/badge/Creator-Mustafa_Khizar-1C1917?style=flat&logo=github" alt="GitHub Profile" />
     </a>
     <img src="https://img.shields.io/badge/Privacy-100%25_In--Browser-15803D?style=flat" alt="100% Client-Side" />
   </p>
@@ -34,9 +34,11 @@
 
 Most web compressors upload your private images to an offshore cloud server, queue them behind artificial limits, slap on watermarks, or badger you for monthly subscriptions.
 
-**Image Compressor by Mustafa** is a browser-native image optimization workspace. It performs high-fidelity JPEG, PNG, and WebP compression directly on your local device hardware using the HTML5 Canvas API and `compressorjs`.
+**Image Compressor by Mustafa** is a completely redesigned, browser-native image optimization workspace. It performs high-fidelity JPEG, PNG, and WebP compression directly on your local device hardware using the HTML5 Canvas API and `compressorjs`.
 
 Zero uploads. Zero APIs. Zero rate limits. Your photos never leave your device.
+
+This project is an independently maintained redesign built on top of an [MIT-licensed open-source foundation](#-license--attribution). The entire UI, branding, design system, and user experience have been rebuilt from scratch by [Mustafa Khizar](https://github.com/KhizarDoingProgramming).
 
 ---
 
@@ -144,9 +146,9 @@ Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ## ⚖️ License & Attribution
 
-- Built & redesigned by **[Mustafa Khizar](https://github.com/KhizarDoingProgramming)**.
-- Original image compression foundation derived from open-source work by **[Abue Ammar](https://github.com/abue-ammar)** under the MIT License.
-- Full details in [LICENSE](LICENSE).
+- Created, redesigned & maintained by **[Mustafa Khizar](https://github.com/KhizarDoingProgramming)**.
+- Original upstream compression engine by **[Abue Ammar](https://github.com/abue-ammar)**, licensed under MIT.
+- Full license details in [LICENSE](LICENSE).
 
 ---
 

@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
 
     # Optional: restrict to your repo only
-    if: github.repository == 'image-compressor/image-compressor.github.io'
+    if: github.repository == 'KhizarDoingProgramming/image-compressor-by-mustafa'
 
     steps:
       - uses: actions/checkout@v4

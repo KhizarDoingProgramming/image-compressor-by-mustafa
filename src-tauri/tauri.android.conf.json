@@ -1,7 +1,7 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
-  "productName": "Image Compressor",
-  "identifier": "com.abueammar.imagecompressor",
+  "productName": "Image Compressor by Mustafa",
+  "identifier": "com.mustafakhizar.imagecompressor",
   "plugins": {
     "dialog": null,
     "fs": null,
